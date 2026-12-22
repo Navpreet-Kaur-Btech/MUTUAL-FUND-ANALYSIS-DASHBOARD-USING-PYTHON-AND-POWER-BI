@@ -4,7 +4,7 @@
 **Project By: Navpreet Kaur**
 
 ---
-
+ http://127.0.0.1:8502
 ## 📌 Project Overview
 
 The **Mutual Fund Analysis Project** is a data analytics project developed using Python, Pandas, Excel and Microsoft Power BI. The main objective of this project is to analyze mutual fund schemes, understand their performance, compare investment returns and identify funds based on risk and return parameters.
